@@ -1,4 +1,4 @@
-# Data Analysis with Python 📊
+﻿# Data Analysis with Python 📊
 
 This part of my learning focuses on data analysis and visualization using popular Python libraries like NumPy, Pandas, Matplotlib, and Seaborn.  
 Each folder contains practice files and examples related to the topic.
@@ -33,3 +33,15 @@ Each folder contains practice files and examples related to the topic.
 - Built statistical plots with Seaborn
 - Used visualizations like heatmaps, boxplots, and pairplots
 - Enhanced visual storytelling with themes and palettes
+
+
+---
+
+## Setup
+```bash
+python -m venv venv
+venv\Scripts\activate      # Windows
+pip install -r requirements.txt
+jupyter notebook
+```
+
